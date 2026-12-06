@@ -1,87 +1,53 @@
-# Hi, I'm Aravinth Kumar G 👋
+&#x20;\<div align="center">
 
-### Software Test Engineer | QA Engineer | Automation Tester
+# 👋 Hi, I'm Aravinth Kumar
 
-🚀 Passionate about delivering high-quality software through Manual and Automation Testing.
+### I'm a Software Test Engineer | QA Engineer 🚀
 
-- 👨‍💻 Software Tester with 2 years of experience in Software Testing.
-- 🏢 Currently working at Realiti.io.
-- 🧪 Experienced in Manual Testing, Automation Testing and API Testing.
-- 🎭 Working with Playwright and JavaScript for test automation.
+\</div>
+
+---
+
+### 🙋 About Me
+
+- 👨‍💻 Software Test Engineer with **2 years of experience** in Manual and Automation Testing.
+- 🧪 Passionate about finding bugs and delivering high-quality software.
+- 🤖 Working with **Playwright and JavaScript** for test automation.
 - 🔍 Experienced in Functional, Regression, Smoke, Sanity and UI Testing.
-- 📊 Testing CRM modules including Leads, Stocks, Pipeline and Reports.
-- 🌱 Currently improving my automation and API testing skills.
-- 🎯 Goal: To grow as a skilled SDET and contribute to software quality.
+- 🔗 Working on API Testing using **Postman** and performance testing using **JMeter**.
+- 🚀 Currently testing web-based CRM applications and end-to-end business workflows.
+- 📚 Always learning new testing tools and improving automation skills.
 
 ---
 
-## 🛠️ Technical Skills
+### 🚀 Languages and Tools
 
-**Manual Testing**
-- Functional Testing
-- Regression Testing
-- Smoke Testing
-- Sanity Testing
-- UI Testing
-- Test Case Design & Execution
-- Bug Reporting & Defect Management
+\<p align="left">   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge\&logo=playwright\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Apache_JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white](https://img.shields.io/badge/Apache_JMeter-D22128?style=for-the-badge\&logo=apachejmeter\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</p>
 
-**Automation Testing**
-- Playwright
-- JavaScript
-- Page Object Model (POM)
+**Testing Skills**
 
-**API & Performance Testing**
-- Postman
-- JMeter
-
-**Tools & Technologies**
-- Git & GitHub
-- Agile / Scrum
-- VS Code
+\<p align="left">   \<img src="[https://img.shields.io/badge/Manual_Testing-0A9396?style=flat-square](https://img.shields.io/badge/Manual_Testing-0A9396?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Automation_Testing-264653?style=flat-square](https://img.shields.io/badge/Automation_Testing-264653?style=flat-square)" />   \<img src="[https://img.shields.io/badge/API_Testing-EE9B00?style=flat-square](https://img.shields.io/badge/API_Testing-EE9B00?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Functional_Testing-457B9D?style=flat-square](https://img.shields.io/badge/Functional_Testing-457B9D?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Regression_Testing-6A4C93?style=flat-square](https://img.shields.io/badge/Regression_Testing-6A4C93?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Agile_Scrum-2A9D8F?style=flat-square](https://img.shields.io/badge/Agile_Scrum-2A9D8F?style=flat-square)" /> \</p>
 
 ---
 
-## 🚀 Testing Projects
+### 🤝 Connect With Me
 
-🔹 **Playwright Automation Framework**
-- Automated web application test scenarios using Playwright and JavaScript.
-- Implemented Page Object Model (POM).
-- Created reusable automation methods.
-
-🔹 **API Testing**
-- API testing using Postman.
-- Validated API responses, status codes and request/response data.
-
-🔹 **Manual Testing**
-- Created test scenarios and test cases.
-- Performed functional and regression testing.
-- Identified, reported and tracked defects.
+\<p align="left">
+&#x20; \<a href="[https://www.linkedin.com/in/aravinth-guna](https://www.linkedin.com/in/aravinth-guna)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/aravinthguna](https://github.com/aravinthguna)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:aravinthkumar.guna\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
-## 📚 Currently Learning
+\<div align="center">
 
-- Advanced Playwright Automation
-- API Automation Testing
-- JavaScript for Test Automation
-- Automation Framework Development
+⭐ **Quality is not an act, it is a habit!**
 
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aravinthguna&show_icons=true&theme=dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aravinthguna&layout=compact&theme=dark)
-
----
-
-## 🤝 Connect With Me
-
-- 💼 LinkedIn: https://www.linkedin.com/in/aravinth-guna
-- 🌐 Portfolio: https://aravinthkumar-qa.vercel.app
-- 📧 Email: aravinthkumar.guna@gmail.com
-- 🐙 GitHub: https://github.com/aravinthguna
-
-**"Quality is not an act, it is a habit."** 🚀
+\</div>
